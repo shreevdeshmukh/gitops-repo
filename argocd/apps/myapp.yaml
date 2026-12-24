@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: git@github.com:jadeja-rajpal/gitops-repo.git
+    repoURL: git@github.com:shreevdeshmukh/gitops-repo.git
     targetRevision: main
     path: charts/myapp
   destination:
